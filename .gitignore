@@ -1,0 +1,18 @@
+.vercel
+
+# dependencies
+node_modules
+
+# build output
+dist
+
+# environment variables — never commit these
+.env
+.env.local
+.env.*.local
+
+# reference dumps & archives
+NetMirror-Extension-master/
+netmirror-web-main/
+page_content/
+*.zip
